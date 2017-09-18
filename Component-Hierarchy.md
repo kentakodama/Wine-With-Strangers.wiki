@@ -10,7 +10,16 @@ Functional Component Hierarchy
 
 * NavBar
     * Components:
-       * SessionButtonsContainer + SessionButtons
+       * SessionButtonsContainer + SessionButtons (what's this?)
           * State: session //(what's this?)
 
+*CitiesIndexContainer + CitiesIndex
+    * Route: /cities
+    * State: cities
+    * Components:
+        * CitiesIndexItem
+           * State: cities[:id], cities[:name], ui(whats this???)
+        * CityShow
+           * entities[:events]
 
+*City
