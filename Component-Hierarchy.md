@@ -1,19 +1,19 @@
 React Component Hierarchy
 
 Functional Component Hierarchy
-* Root 
+* Root
     * App
         * NavBar
-        * MainPage 
-        * Footer 
+        * MainPage
+        * Footer
 
 
 * NavBar
     * Components:
-       * SessionButtonsContainer + SessionButtons (what's this?)
-          * State: session //(what's this?)
+       * SessionButtonsContainer + SessionButtons
+          * State: session
 
-*CitiesIndexContainer + CitiesIndex
+* CitiesIndexContainer + CitiesIndex
     * Route: /cities
     * State: cities
     * Components:
@@ -22,4 +22,15 @@ Functional Component Hierarchy
         * CityShow
            * entities[:events]
 
-*City
+* DashboardContainer + EventsIndex (does this work??)
+    * Route: /myEvents
+    * State: events
+    * Components:
+      * EventsIndexItem
+        * State: entities[:events], entities[:user]
+
+
+## Session
++ SessionFormContainer + SessionForm
+  + Route: `/login` and `/signup`
+  + State: `errors.login`
