@@ -28,7 +28,6 @@
 + `POST /api/rsvp` - rsvp to an event
 + `DELETE /api/rsvp` - cancel event attendance
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).
 
 ---
 
@@ -41,4 +40,4 @@ Note: likes does not include a `GET` route because we will have these routes ren
 + `/users/:userId/event/eventId` - user's hosted events
 + `/event/new` - create a event
 + `/event/:eventId` - event show
-+ `/event/:eventId/edit` - update a chirp
++ `/event/:eventId/edit` - update an event
