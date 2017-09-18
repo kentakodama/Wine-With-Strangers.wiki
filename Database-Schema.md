@@ -12,6 +12,8 @@ Users Table
 | created_at      | datetime |                       |
 | updated_at      | datetime |                       |
 
+* has_many events
+* has_many hosted_events
 
 Events Table 
 
@@ -27,10 +29,16 @@ Events Table
 | information | text     | not null              |
 
 
+* belongs_to host, (host_id references users)
+* has_many attendees, (through event memberships table)
+
 Event Memberships Table 
 
 | column   | datatype | details               |
 |----------|----------|-----------------------|
 | id       | integer  | primary key           |
-| user_id  | integer  | not null, foreign key |
+| attendee_id  | integer  | not null, foreign key |
 | event_id | integer  | not null, foreign key |
+
+belongs_to attendee (users)
+belongs_to event (events)
