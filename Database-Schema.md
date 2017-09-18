@@ -28,9 +28,17 @@ Events Table
 | city        | string   | not null              |
 | information | text     | not null              |
 
-
 * belongs_to host, (host_id references users)
 * has_many attendees, (through event memberships table)
+
+Cities Table
+
+| column       | datatype | details               |   |
+|--------------|----------|-----------------------|---|
+| id           | integer  | not null, primary key |   |
+| date_created | datetime |                       |   |
+| date_updated | datetime |                       |   |
+
 
 Event Memberships Table 
 
