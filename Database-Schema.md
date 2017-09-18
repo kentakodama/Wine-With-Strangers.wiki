@@ -20,6 +20,7 @@ Events Table
 | column      | datetype | details               |
 |-------------|----------|-----------------------|
 | id          | integer  | not null, primary key |
+| name        |  string  | not null, primary key |
 | host_id     | integer  | not null, foreign key |
 | address     | string   | not null              |
 | time        | datetime | not null              |
