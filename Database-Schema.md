@@ -28,6 +28,7 @@ Events Table
 
 
 Event Memberships Table 
+
 | column   | datatype | details               |
 |----------|----------|-----------------------|
 | id       | integer  | primary key           |
