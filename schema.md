@@ -1,6 +1,6 @@
 Schema
 
-Users Table 
+Users Table
 
 | column name     | datatype | details               |
 |-----------------|----------|-----------------------|
@@ -15,7 +15,7 @@ Users Table
 * has_many events
 * has_many hosted_events
 
-Events Table 
+Events Table
 
 | column      | datetype | details               |
 |-------------|----------|-----------------------|
@@ -44,7 +44,7 @@ Cities Table
 
 has_many events
 
-Event Memberships Table 
+RSVP Table (joins table)
 
 | column       | datatype | details               |
 |--------------|----------|-----------------------|

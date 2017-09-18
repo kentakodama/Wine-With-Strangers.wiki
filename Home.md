@@ -4,11 +4,9 @@ Welcome to the wine_with_strangers wiki!
 
 [Wine with Strangers]() (this link doesnt work yet)
 
-+ [MVP list]
-+ [Schema]
-+ [Routes]
-+ [Sample State]
-+ [Component Hierarchy]
-+ [Wireframes]
-
-
++ [MVP list](mvp-list)
++ [Wireframes](wireframes)
++ [Component Hierarchy](component-hierarchy)
++ [Sample State](sample-state)
++ [Routes](routes)
++ [Schema](schema)
