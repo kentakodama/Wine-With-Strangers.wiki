@@ -13,18 +13,19 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `city`
+### `cities`
 + `GET /api/cities` - returns relevant cities (filtered by `data`/`params`)
-+ `GET /api/city/:id` - returns city
++ `GET /api/cities/:id` - returns city
 
-### `event`
-+ `GET /api/event` - returns relevant events (filtered by `data`/`params`)
-+ `GET /api/event/:id` - returns event
-+ `POST /api/event` - creates an event
-+ `PATCH /api/event/:id` - edit an event
-+ `DELETE /api/event/:id` - remove a event
+`NB: all events and their information will be fetched from the database when the cities show page is requested in order to avoid requesting data to the server multiple times.`
 
-### `rsvp`
+### `events`
++ `GET /api/events/:id` - returns event
++ `POST /api/events` - creates an event
++ `PATCH /api/events/:id` - edit an event
++ `DELETE /api/events/:id` - remove a event
+
+### `rsvps`
 + `POST /api/rsvp` - rsvp to an event
 + `DELETE /api/rsvp` - cancel event attendance
 
@@ -35,9 +36,9 @@
 + `/login`
 + `/signup`
 + `/cities` - list of cities
-+ `/city/:cityId/events` - shows events for a particular city
++ `/cities/:cityId/events` - shows events for a particular city
 + `/users/:userId` - user dashboard
-+ `/users/:userId/event/eventId` - user's hosted events
-+ `/event/new` - create a event
-+ `/event/:eventId` - event show
-+ `/event/:eventId/edit` - update an event
++ `/users/:userId` - user's hosted events
++ `/cities/:cityId/events/new` - create a event(when in a particular city)
++ `/events/:eventId` - event show
++ `/events/:eventId/edit` - update an event

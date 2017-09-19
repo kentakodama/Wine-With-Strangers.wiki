@@ -13,14 +13,16 @@ Functional Component Hierarchy
        * SessionButtonsContainer + SessionButtons
           * State: session
 
+* CitiesShow
+    * State: entities[:events]
+
 * CitiesIndexContainer + CitiesIndex
     * Route: /cities
-    * State: cities
+    * State: entities[cities]
     * Components:
         * CitiesIndexItem
-           * State: cities[:id], cities[:name], ui(whats this???)
-        * CityShow
-           * entities[:events]
+           * State: cities[:id], cities[:name]
+
 
 * DashboardContainer + EventsIndex (does this work??)
     * Route: /myEvents
