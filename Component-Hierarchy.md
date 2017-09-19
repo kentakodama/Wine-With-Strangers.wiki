@@ -7,10 +7,9 @@ Functional Component Hierarchy
         * MainPage
         * Footer
 
-
 * NavBar
     * Components:
-       * SessionButtonsContainer + SessionButtons
+       * SessionButtons
           * State: session
 
 * CitiesShow
@@ -24,12 +23,19 @@ Functional Component Hierarchy
            * State: cities[:id], cities[:name]
 
 
-* DashboardContainer + EventsIndex (does this work??)
-    * Route: /myEvents
-    * State: events
-    * Components:
-      * EventsIndexItem
-        * State: entities[:events], entities[:user]
+* DashboardContainer (does this work??)
+    * AccountNav
+    * EventsIndexContainer + EventsIndex (used for past, upcoming, hosted events)
+        * Route: /events
+        * State: entities[events]
+        * Components:
+          * EventsIndexItem
+            * State: entities[:events], entities[:user]
+    * AccountInfoContainer + AccountInfoContainer
+        * Route: /account
+        * State: entities[:users]
+    * EventForm
+      Route: /events/create
 
 
 ## Session
