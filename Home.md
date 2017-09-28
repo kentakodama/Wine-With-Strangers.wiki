@@ -2,7 +2,7 @@ Welcome to the wine_with_strangers wiki!
 
 # Wine with Strangers Proposal
 
-[Wine with Strangers]() (this link doesnt work yet)
+[Wine with Strangers](https://wine-with-strangers.herokuapp.com/#/) 
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
